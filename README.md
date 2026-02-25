@@ -34,7 +34,7 @@ The pipeline extracts data from CGWB PDF reports, cleans and merges it into a un
 │   ├── raw/                   # Source CGWB PDFs (not tracked — too large)
 │   ├── extracted/             # CSVs extracted from PDFs (not tracked)
 │   ├── processed/             # master_groundwater.csv (not tracked — 156 MB)
-│   └── results/               # Summary CSVs (tracked except station_trends.csv)
+│   └── results/               # Summary CSVs (all tracked)
 │
 └── outputs/
     ├── plots/                 # 8 PNG charts (tracked)

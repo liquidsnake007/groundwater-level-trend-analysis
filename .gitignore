@@ -28,7 +28,6 @@ data/extracted/
 data/processed/
 
 # ── Large generated outputs ──────────────────────
-data/results/station_trends.csv
 outputs/maps/interactive_depletion_map.html
 
 # ── Debug / scratch scripts ──────────────────────
