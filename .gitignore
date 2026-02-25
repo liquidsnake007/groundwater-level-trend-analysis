@@ -1,0 +1,39 @@
+# ── Python ────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environments ─────────────────────────
+venv/
+.env/
+
+# ── IDE / Editor ─────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS files ─────────────────────────────────────
+Thumbs.db
+.DS_Store
+
+# ── Large data files (exceed GitHub 100 MB limit) ─
+data/raw/
+data/extracted/
+data/processed/
+
+# ── Large generated outputs ──────────────────────
+data/results/station_trends.csv
+outputs/maps/interactive_depletion_map.html
+
+# ── Debug / scratch scripts ──────────────────────
+_check_results.py
+_validate.py
+
+# ── Empty placeholder dirs (kept via .gitkeep) ───
+# notebook/ and reports/ will have .gitkeep files

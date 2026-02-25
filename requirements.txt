@@ -1,0 +1,10 @@
+# Core analysis
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+matplotlib>=3.6
+folium>=0.14
+
+# PDF extraction (Step 01)
+PyMuPDF>=1.23          # fast backend — imported as 'fitz'
+pdfplumber>=0.9        # fallback if PyMuPDF unavailable
