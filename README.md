@@ -103,6 +103,21 @@ python 04_visualise.py
 python 05_map_declining_zones.py
 ```
 
+## Streamlit Dashboard
+
+After generating outputs (or using the tracked sample outputs), launch the dashboard:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+The app reads:
+
+- `data/results/*.csv`
+- `outputs/plots/*.png`
+- `outputs/maps/static_depletion_map.png`
+- `outputs/maps/interactive_depletion_map.html`
+
 ## Outputs
 
 ### Result CSVs (`data/results/`)
